@@ -1,6 +1,10 @@
 # JEPA Dots • Unofficial PyTorch Reproduction
 
-![](./assets/libero_10.gif) ![](/assets/libero_goal.gif) ![](/assets/libero_object.gif)
+<img src="./assets/libero_10.gif" alt="데모" width="400" />
+<img src="./assets/libero_object.gif" alt="데모" width="400" />
+<img src="./assets/libero_spatial.gif" alt="데모" width="400" />
+
+
 
 [Original paper](https://arxiv.org/abs/2611.24062) · [Results](#results) · [Quick start](#quick-start) · [Reproduction notes](#reproduction-notes) · [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO)
 
