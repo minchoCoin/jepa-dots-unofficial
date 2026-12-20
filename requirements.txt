@@ -1,0 +1,17 @@
+torch>=2.6
+torchvision>=0.21
+numpy==1.26.4
+h5py
+huggingface-hub>=0.34,<1
+transformers==4.56.2
+robosuite==1.4.1
+mujoco==3.2.7
+bddl
+easydict
+gym==0.26.2
+pyyaml
+cloudpickle
+termcolor
+future
+matplotlib==3.10.3
+opencv-python==4.11.0.86

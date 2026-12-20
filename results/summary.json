@@ -1,0 +1,13 @@
+{
+  "sha256": "63824382b3b4d71600254e3a2baeff6c884722f7e7d91df239eb8fed7255e799",
+  "epoch": 59,
+  "success": 0.752,
+  "wins": 3008,
+  "episodes": 4000,
+  "suites": {
+    "libero_spatial": 0.824,
+    "libero_object": 0.886,
+    "libero_goal": 0.821,
+    "libero_10": 0.477
+  }
+}
