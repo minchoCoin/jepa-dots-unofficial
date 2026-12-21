@@ -1,7 +1,13 @@
 # JEPA Dots • Unofficial PyTorch Reproduction
+turn on the stove and put the moka pot on it:
 
 <img src="./assets/libero_10.gif" alt="데모" width="400" />
+
+pick up the ketchup and place it in the basket:
+
 <img src="./assets/libero_object.gif" alt="데모" width="400" />
+
+pick up the black bowl on the cookie box and place it on the plate: 
 <img src="./assets/libero_spatial.gif" alt="데모" width="400" />
 
 
@@ -12,6 +18,11 @@ This independent implementation of **JEPA Dots** trains a language-guided robot 
 
 The central question is whether a robot can change its plan when an instruction changes while still predicting the same physical outcome for a fixed action. JEPA Dots separates these two computations. The policy sees the instruction, while the world model predicts future visual features from observations and supplied actions.
 
+## Parameters
+|  | Parameters   |
+|------------|--------:|
+| Total      | ~39.26M |
+| Trainable  | ~16.55M |
 ## Results
 
 Each suite contains 10 tasks. We evaluated one checkpoint on 50 official initial states per task with two random streams. All 40 tasks appeared in training. These scores measure closed-loop control on familiar tasks and do not establish generalization to unseen tasks.
